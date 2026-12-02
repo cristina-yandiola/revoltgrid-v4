@@ -3,9 +3,11 @@
 // vs the unconstrained total (lime line); hatched gap = modelled FCA impact.
 // Series built from real market data: EPEX Spot day-ahead hourly arbitrage value,
 // Regelleistung aFRR/FCR capacity auctions, TSO redispatch intensity, Apr 2025 - Mar 2026 weekly.
+// `wide` lets the card fill its grid column (fca-analysis) instead of capping at max-w-md (homepage band).
+const { wide = false } = Astro.props
 ---
 
-<div class="w-full max-w-md rounded-lg bg-white p-6 text-neutral-800 shadow-2xl">
+<div class:list={['w-full rounded-lg bg-white p-6 text-neutral-800 shadow-2xl', wide ? 'max-w-none' : 'max-w-md']}>
 	<div class="mb-1 flex items-baseline justify-between gap-3">
 		<h3 class="font-headings text-sm font-semibold">Revenue streams under a flexible connection</h3>
 		<span class="shrink-0 text-[10.5px] text-neutral-400">Illustrative example</span>

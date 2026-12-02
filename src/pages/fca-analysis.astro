@@ -45,41 +45,6 @@ const questions = [
 	['Is the flexible offer better than waiting for firm?', 'Sooner-but-limited vs later-but-firm is a modelling question. We put numbers on both sides, including firm-capacity options where offered.']
 ]
 
-const pillars = [
-	{
-		tag: 'Before you commit to a site',
-		title: 'Where to build',
-		promise: 'Find the nodes where a connection is realistic — and worth having.',
-		items: [
-			'Substation screening & grid scoring',
-			'Curtailment & redispatch exposure',
-			'Queue status & application procedures',
-			'What to request from the operator'
-		]
-	},
-	{
-		tag: 'Before you sign',
-		title: 'What you’ll really earn',
-		promise: 'Offers, FCAs and constraints translated into revenue, cycles and bankability.',
-		items: [
-			'Connection offer & FCA assessment',
-			'Revenue under operating constraints',
-			'Firm vs flexible vs waiting, quantified',
-			'Negotiation preparation'
-		]
-	},
-	{
-		tag: 'Before you buy or finance',
-		title: 'What you’re actually buying',
-		promise: 'The grid side of a transaction, verified against sources a lender accepts.',
-		items: [
-			'Grid due diligence on projects & portfolios',
-			'Contract & permit document review',
-			'Risk register with evidence labels',
-			'The questions to put to the seller'
-		]
-	}
-]
 ---
 
 <Layout title={SEO.title} description={SEO.description}>
@@ -137,7 +102,7 @@ const pillars = [
 	</Section>
 
 	<Section id="fca-impact" mode="light" surfaceColor classes="!pb-10">
-		<div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+		<div class="mx-auto grid max-w-5xl items-center gap-12 lg:grid-cols-2">
 			<div>
 				<Eyebrow title="The cost, quantified" />
 				<h2 class="mb-6 font-headings text-3xl font-semibold leading-tight text-neutral-700 lg:text-4xl">
@@ -153,8 +118,8 @@ const pillars = [
 					Your agreement’s terms produce a different number. That number is the deliverable.
 				</p>
 			</div>
-			<div class="mx-auto w-full lg:mx-0 lg:justify-self-end">
-				<FcaImpactChart />
+			<div class="mx-auto w-full lg:mx-0">
+				<FcaImpactChart wide />
 			</div>
 		</div>
 	</Section>
@@ -171,42 +136,6 @@ const pillars = [
 						<div class="grid gap-3 py-7 md:grid-cols-[1fr_1.4fr] md:gap-10">
 							<h3 class="font-headings text-lg font-semibold text-neutral-800">{q}</h3>
 							<p class="text-[15px] leading-relaxed text-neutral-600">{a}</p>
-						</div>
-					))
-				}
-			</div>
-		</div>
-	</Section>
-
-	<Section id="fca-advisory" mode="light" classes="!bg-white">
-		<div class="mx-auto max-w-5xl">
-			<Eyebrow title="Advisory scope" />
-			<h2 class="mb-5 font-headings text-3xl font-semibold leading-tight text-neutral-700 lg:text-4xl">
-				Wherever the grid decides your business case.
-			</h2>
-			<p class="mb-10 max-w-3xl text-[15px] leading-relaxed text-neutral-600">
-				German power prices are national. The grid is local — and it is what makes or breaks a
-				project. We advise at the three moments where it does.
-			</p>
-			<div class="grid gap-6 lg:grid-cols-3">
-				{
-					pillars.map((p) => (
-						<div class="flex flex-col rounded-xl border border-neutral-200 p-7">
-							<p class="mb-3 font-mono text-[11px] font-bold uppercase tracking-[0.15em] text-primary-700">
-								{p.tag}
-							</p>
-							<h3 class="mb-2 font-headings text-xl font-semibold text-neutral-800">{p.title}</h3>
-							<p class="mb-5 text-[15px] leading-relaxed text-neutral-600">{p.promise}</p>
-							<ul class="mt-auto space-y-2 border-t border-neutral-100 pt-4">
-								{
-									p.items.map((item) => (
-										<li class="flex items-baseline gap-2.5 text-sm leading-snug text-neutral-600">
-											<span class="h-1.5 w-1.5 shrink-0 translate-y-[-1px] rounded-full bg-accent-500" />
-											{item}
-										</li>
-									))
-								}
-							</ul>
 						</div>
 					))
 				}
