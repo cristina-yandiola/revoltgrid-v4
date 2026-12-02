@@ -1,6 +1,7 @@
 ---
-// FCA advisory band — dark petrol register (used ONCE on the page), report-excerpt proof
+// FCA advisory band — dark petrol register (used ONCE on the page), FCA-impact chart proof
 import Button from '../../ui/Button.astro'
+import FcaImpactChart from '../../sections/fca/FcaImpactChart.astro'
 import { Icon } from 'astro-icon/components'
 ---
 
@@ -30,65 +31,7 @@ import { Icon } from 'astro-icon/components'
 			</div>
 		</div>
 		<div class="justify-self-center lg:justify-self-end">
-			<div class="w-full max-w-md rounded-lg bg-white p-6 text-neutral-800 shadow-2xl">
-				<div class="mb-1 flex items-baseline justify-between gap-3">
-					<h3 class="font-headings text-sm font-semibold">What a flexible connection takes, month by month</h3>
-					<span class="shrink-0 text-[10.5px] text-neutral-400">Modelled example</span>
-				</div>
-				<p class="mb-4 text-xs text-neutral-400">
-					Monthly revenue of an indicative 2&nbsp;h BESS — markets stacked under the FCA, line without it
-				</p>
-				<svg viewBox="0 0 470 192" class="w-full" role="img" aria-label="Monthly BESS revenue by market under a flexible connection agreement, with the unconstrained total as a line; the hatched gap is the modelled FCA impact of twelve percent per year">
-					<defs>
-						<pattern id="fcagap" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-							<rect width="6" height="6" fill="#F3F5F5"/>
-							<line x1="0" y1="0" x2="0" y2="6" stroke="#BDC8C6" stroke-width="1.4"/>
-						</pattern>
-					</defs>
-					<!-- gridlines + y labels (€k/MW per month) -->
-					<g stroke="#eef2f1" stroke-width="1" stroke-dasharray="4 4">
-						<line x1="34" y1="41.6" x2="398" y2="41.6"/>
-						<line x1="34" y1="96.8" x2="398" y2="96.8"/>
-					</g>
-					<g font-size="8.5" fill="#9aa6a2" font-family="ui-sans-serif,system-ui" text-anchor="end">
-						<text x="29" y="44.6">€20k</text>
-						<text x="29" y="99.8">€10k</text>
-						<text x="29" y="155">0</text>
-					</g>
-					<!-- stacked revenue under FCA: wholesale / aFRR capacity / FCR (Apr 2025 – Mar 2026) -->
-					<path fill="#1A7F7A" d="M34.0,115.0 L67.1,105.8 L100.2,104.6 L133.3,127.4 L166.4,115.4 L199.5,110.8 L232.5,116.2 L265.6,129.2 L298.7,138.2 L331.8,125.5 L364.9,134.4 L398.0,103.5 L398.0,152.0 L364.9,152.0 L331.8,152.0 L298.7,152.0 L265.6,152.0 L232.5,152.0 L199.5,152.0 L166.4,152.0 L133.3,152.0 L100.2,152.0 L67.1,152.0 L34.0,152.0 Z"/>
-					<path fill="#4FA5A0" d="M34.0,94.0 L67.1,73.3 L100.2,76.7 L133.3,108.8 L166.4,94.8 L199.5,74.1 L232.5,86.8 L265.6,115.1 L298.7,129.6 L331.8,118.0 L364.9,128.6 L398.0,89.9 L398.0,103.5 L364.9,134.4 L331.8,125.5 L298.7,138.2 L265.6,129.2 L232.5,116.2 L199.5,110.8 L166.4,115.4 L133.3,127.4 L100.2,104.6 L67.1,105.8 L34.0,115.0 Z"/>
-					<path fill="#A8D6D5" d="M34.0,69.8 L67.1,40.7 L100.2,52.5 L133.3,88.2 L166.4,74.3 L199.5,53.5 L232.5,67.6 L265.6,103.8 L298.7,121.5 L331.8,105.9 L364.9,119.0 L398.0,69.4 L398.0,89.9 L364.9,128.6 L331.8,118.0 L298.7,129.6 L265.6,115.1 L232.5,86.8 L199.5,74.1 L166.4,94.8 L133.3,108.8 L100.2,76.7 L67.1,73.3 L34.0,94.0 Z"/>
-					<!-- the FCA impact: gap between unconstrained total and the stack -->
-					<path fill="url(#fcagap)" d="M34.0,60.6 L67.1,30.9 L100.2,41.6 L133.3,80.0 L166.4,67.6 L199.5,44.0 L232.5,56.0 L265.6,93.3 L298.7,110.4 L331.8,93.9 L364.9,111.5 L398.0,59.5 L398.0,69.4 L364.9,119.0 L331.8,105.9 L298.7,121.5 L265.6,103.8 L232.5,67.6 L199.5,53.5 L166.4,74.3 L133.3,88.2 L100.2,52.5 L67.1,40.7 L34.0,69.8 Z"/>
-					<!-- total without FCA -->
-					<path fill="none" stroke="#0A2628" stroke-width="2" stroke-linejoin="round" d="M34.0,60.6 L67.1,30.9 L100.2,41.6 L133.3,80.0 L166.4,67.6 L199.5,44.0 L232.5,56.0 L265.6,93.3 L298.7,110.4 L331.8,93.9 L364.9,111.5 L398.0,59.5"/>
-					<!-- FCA impact annotation -->
-					<g font-size="9" font-family="ui-sans-serif,system-ui" fill="#5d6a68">
-						<text x="300" y="34">FCA impact: <tspan font-weight="600" fill="#0A2628">−12% / year</tspan></text>
-						<line x1="322" y1="38" x2="316" y2="96" stroke="#9aa6a2" stroke-width="1"/>
-					</g>
-					<!-- direct series labels -->
-					<g font-size="9" font-family="ui-sans-serif,system-ui">
-						<text x="403" y="57" fill="#0A2628" font-weight="600">Total</text>
-						<text x="403" y="67" fill="#0A2628" font-weight="600">without FCA</text>
-						<text x="403" y="82.5" fill="#6FA3A0">FCR</text>
-						<text x="403" y="99.5" fill="#35837E">aFRR</text>
-						<text x="403" y="130.5" fill="#1A7F7A">Wholesale</text>
-					</g>
-					<!-- x axis -->
-					<g font-size="9" fill="#9aa6a2" font-family="ui-sans-serif,system-ui">
-						<text x="34" y="168">Apr '25</text>
-						<text x="133" y="168">Jul '25</text>
-						<text x="232" y="168">Oct '25</text>
-						<text x="331" y="168">Jan '26</text>
-					</g>
-				</svg>
-				<p class="mt-3 text-[10px] leading-snug text-neutral-400">
-					Source: Revolt revenue model — EPEX Spot day-ahead, Regelleistung aFRR &amp; FCR capacity
-					prices, TSO redispatch data, Apr 2025 – Mar 2026. FCA terms representative; impact modelled.
-				</p>
-			</div>
+			<FcaImpactChart />
 		</div>
 	</div>
 </section>

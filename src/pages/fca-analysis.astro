@@ -6,6 +6,7 @@ import Eyebrow from '../components/ui/Eyebrow.astro'
 import Button from '../components/ui/Button.astro'
 import CTA from '../components/blocks/homepage/CTA.astro'
 import ReportMock from '../components/sections/fca/ReportMock.astro'
+import FcaImpactChart from '../components/sections/fca/FcaImpactChart.astro'
 import { Icon } from 'astro-icon/components'
 
 const SEO = {
@@ -42,6 +43,33 @@ const questions = [
 	['How many cycles can the battery actually run?', 'Limitation curves and night windows decide whether your second daily cycle exists. We compute it from the published rules, not from intuition.'],
 	['Which revenues survive?', 'FCA terms commonly restrict balancing-market participation and intraday re-trading in stress hours. We model the revenue stack the contract actually permits.'],
 	['Is the flexible offer better than waiting for firm?', 'Sooner-but-limited vs later-but-firm is a modelling question. We put numbers on both sides, including firm-capacity options where offered.']
+]
+
+const advisory = [
+	{
+		title: 'Siting & connection strategy',
+		text: 'Which substations are worth pursuing: congestion history, grid build-out plans and application procedures, compared across candidate nodes before you commit land or fees.'
+	},
+	{
+		title: 'Curtailment & redispatch exposure',
+		text: 'Historic and structural curtailment at a node, built from published TSO and DSO data — what was cut, why, and whether the driver is being built away or is here to stay.'
+	},
+	{
+		title: 'Connection offers & FCAs',
+		text: 'Clause-by-clause reading of connection offers, flexible connection agreements and operating annexes, translated into an operating envelope and a euro impact.'
+	},
+	{
+		title: 'Revenue under constraints',
+		text: 'Day-ahead, intraday and balancing revenue modelling for constrained assets: scenario bands, cycle budgets and dispatch limits presented so a lender can interrogate them.'
+	},
+	{
+		title: 'Grid due diligence',
+		text: 'Document-based review of a project’s grid position for an acquisition: connection status, contract terms, open risks and the questions to put to the seller.'
+	},
+	{
+		title: 'Grid-operator engagement',
+		text: 'What to request from the TSO or DSO and how: information requests, parameter lists and a prioritised set of points worth raising before signature.'
+	}
 ]
 ---
 
@@ -99,6 +127,29 @@ const questions = [
 		</div>
 	</Section>
 
+	<Section id="fca-impact" mode="light" surfaceColor classes="!pb-10">
+		<div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[0.9fr_1.1fr]">
+			<div>
+				<Eyebrow title="The cost, quantified" />
+				<h2 class="mb-6 font-headings text-3xl font-semibold leading-tight text-neutral-700 lg:text-4xl">
+					One picture: what an FCA does to the revenue stack.
+				</h2>
+				<p class="mb-4 max-w-xl text-[15px] leading-relaxed text-neutral-600">
+					An indicative 2&nbsp;h battery over the latest four full quarters: monthly revenue by
+					market under a representative FCA, stacked — against the same asset without the
+					agreement. The hatched gap is the cost: modelled at −12% over the year, and
+					concentrated in the congested months when revenues are already lean.
+				</p>
+				<p class="max-w-xl text-[15px] leading-relaxed text-neutral-600">
+					Your agreement’s terms produce a different number. That number is the deliverable.
+				</p>
+			</div>
+			<div class="mx-auto w-full lg:mx-0 lg:justify-self-end">
+				<FcaImpactChart />
+			</div>
+		</div>
+	</Section>
+
 	<Section id="fca-questions" mode="light" surfaceColor>
 		<div class="mx-auto max-w-5xl">
 			<Eyebrow title="The questions we answer" />
@@ -111,6 +162,30 @@ const questions = [
 						<div class="grid gap-3 py-7 md:grid-cols-[1fr_1.4fr] md:gap-10">
 							<h3 class="font-headings text-lg font-semibold text-neutral-800">{q}</h3>
 							<p class="text-[15px] leading-relaxed text-neutral-600">{a}</p>
+						</div>
+					))
+				}
+			</div>
+		</div>
+	</Section>
+
+	<Section id="fca-advisory" mode="light" classes="!bg-white">
+		<div class="mx-auto max-w-5xl">
+			<Eyebrow title="Where we advise" />
+			<h2 class="mb-5 font-headings text-3xl font-semibold leading-tight text-neutral-700 lg:text-4xl">
+				Advisory beyond the FCA.
+			</h2>
+			<p class="mb-10 max-w-3xl text-[15px] leading-relaxed text-neutral-600">
+				German wholesale and balancing prices are national — what separates one battery project
+				from another is the grid: the node, the operator, the queue and the contract. Our advisory
+				covers that grid side of the business case, from first siting screen to signed connection.
+			</p>
+			<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+				{
+					advisory.map((a) => (
+						<div class="rounded-xl border border-neutral-200 p-6">
+							<h3 class="mb-2.5 font-headings text-base font-semibold text-neutral-800">{a.title}</h3>
+							<p class="text-sm leading-relaxed text-neutral-600">{a.text}</p>
 						</div>
 					))
 				}
