@@ -19,7 +19,10 @@ const SEO = {
 
 const dropdownOptions = [
 	{ value: 'GridScore demo', label: 'GridScore demo' },
-	{ value: 'Grid advisory / project assessment', label: 'Grid advisory / project assessment' },
+	{ value: 'FCA & connection-offer analysis', label: 'FCA & connection-offer analysis' },
+	{ value: 'Grid studies & reports', label: 'Grid studies & reports' },
+	{ value: 'Grid advisory', label: 'Grid advisory' },
+	{ value: 'Partnership', label: 'Partnership' },
 	{ value: 'Other', label: 'Other' }
 ]
 ---
@@ -31,14 +34,16 @@ const dropdownOptions = [
 				<h2 class="mb-8 font-headings text-3xl font-bold leading-tight lg:text-4xl">
 					<span class="marker-highlight">Get in touch</span>
 				</h2>
-				<p class="mb-6 text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
+				<p class="mb-8 text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
 					Get in touch to discuss GridScore, project-specific assessments, or strategic grid
 					advisory.
 				</p>
-				<p class="mb-10 text-lg leading-relaxed text-neutral-600 dark:text-neutral-300">
-					We're a multilingual team — all of us speak English and German fluently, so reach out in
-					whichever you prefer.
-				</p>
+				<div class="mb-10">
+					<Button size="lg" style="accent-light" link="https://cal.com/revoltenergy/introcall">
+						Book a Call
+						<Icon name="arrow-right" class="ml-2 h-4 w-4" />
+					</Button>
+				</div>
 				<div
 					class="divide-y divide-neutral-200 border-y border-neutral-200 dark:divide-neutral-800 dark:border-neutral-800"
 				>
@@ -63,14 +68,8 @@ const dropdownOptions = [
 						</div>
 					</a>
 				</div>
-				<div class="mt-8">
-					<Button size="lg" style="accent-light" link="https://cal.com/revoltenergy/introcall">
-						Book a Call
-						<Icon name="arrow-right" class="ml-2 h-4 w-4" />
-					</Button>
-				</div>
 				<div
-					class="mt-12 flex items-center gap-3 text-sm font-medium text-neutral-600 dark:text-neutral-300"
+					class="mt-10 flex items-center gap-3 text-sm font-medium text-neutral-600 dark:text-neutral-300"
 				>
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
@@ -93,6 +92,9 @@ const dropdownOptions = [
 					</svg>
 					<span>Berlin, Germany</span>
 				</div>
+				<p class="mt-8 max-w-sm text-sm leading-relaxed text-neutral-500 dark:text-neutral-400">
+					Analyses delivered for operating storage clients — every figure sourced and labelled.
+				</p>
 			</Col>
 			<Col span="6" classes="lg:col-start-7">
 				<div
@@ -137,14 +139,28 @@ const dropdownOptions = [
 							classes="w-full"
 							data-fs-submit-btn
 						>
-							SEND INQUIRY
+							Send message
 							<Icon name="arrow-right" class="ml-2 h-4 w-4" />
 						</Button>
+						<p class="text-center text-sm text-neutral-500 dark:text-neutral-400">
+							We reply within one business day — in English or German.
+						</p>
+						<p class="text-center text-[11px] leading-snug text-neutral-400">
+							Protected by reCAPTCHA — the Google
+							<a href="https://policies.google.com/privacy" class="underline">Privacy Policy</a> and
+							<a href="https://policies.google.com/terms" class="underline">Terms of Service</a> apply.
+						</p>
 					</form>
 				</div>
 			</Col>
 		</Row>
 	</Section>
+	<style is:global>
+		/* Badge hidden per Google's terms: the reCAPTCHA attribution text is shown under the form instead */
+		.grecaptcha-badge {
+			visibility: hidden;
+		}
+	</style>
 	<script is:inline>
 		// This runs on the initial load AND every time you switch pages asynchronously
 		document.addEventListener('astro:page-load', () => {
