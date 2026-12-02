@@ -3,16 +3,15 @@ import SectionWithImage from '../../../components/ui/SectionWithImage.astro'
 import Button from '../../../components/ui/Button.astro'
 import Col from '../../../components/ui/Col.astro'
 import Row from '../../../components/ui/Row.astro'
-import pylonsImage from '../../../assets/aerial-powerlines-top.jpg'
+import pylonsImage from '../../../assets/powerlines-3.jpg'
 ---
 
 <SectionWithImage
 	id="strategy-hero"
 	image={pylonsImage}
-	imageAlt="Aerial view of high-voltage transmission lines crossing the German countryside"
+	imageAlt="High-voltage transmission pylons seen from below"
 	mode="light"
 	surfaceColor
-	imageClasses="grayscale-[0.2] contrast-[1.05] !object-top"
 >
 	<Row classes="items-center">
 		<Col span="12" classes="relative z-10">
@@ -20,9 +19,13 @@ import pylonsImage from '../../../assets/aerial-powerlines-top.jpg'
 				Specialist Grid Advisory
 			</p>
 			<h1 class="mb-6 font-headings text-3xl font-bold leading-tight lg:text-4xl">Grid Advisory</h1>
+			<p class="mb-4 max-w-xl text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
+				The right partner for strategic advisory on grid access and project feasibility — for
+				battery storage, data centers and renewables.
+			</p>
 			<p class="mb-10 max-w-xl text-lg leading-relaxed text-neutral-600 dark:text-neutral-400">
-				Project-specific grid intelligence and strategic advisory for developers and investors
-				navigating Germany's evolving grid landscape.
+				Project-specific grid intelligence for developers and investors navigating Germany's
+				evolving grid landscape — from the first siting screen to the signed connection.
 			</p>
 			<div class="flex flex-wrap gap-4">
 				<Button size="lg" style="accent-light" link="/contact">Book a Call</Button>
