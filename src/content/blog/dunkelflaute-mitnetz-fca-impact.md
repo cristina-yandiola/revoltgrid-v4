@@ -20,6 +20,8 @@ In our preliminary analysis, the three MITNETZ FCA configurations reduced co-opt
 
 Wind and solar covered roughly 5–8% of German electricity demand on 3–6 December, down from 35–36% on 1–2 December. The German–Luxembourg day-ahead price reached €994/MWh at 16:45 CET on 3 December. For a battery, a price spike like that makes the timing of its grid access commercially important. The value of being able to discharge depends on when the battery could charge, what it paid for that energy, and how much capacity it can still offer to other markets. *Source: api.energy-charts.info*
 
+![Modelled battery margin impact of MITNETZ FCA variants during the December 2026 Dunkelflaute](/images/blog/dunkelflaute-mitnetz-fca-cropped.png)
+
 ## How the three MITNETZ FCA configurations work
 
 MITNETZ's published framework links a standalone battery's import and export limits to forecast wind and solar generation at reference locations assigned to the project. The applicable forecast is converted into a reference generation level using MITNETZ's published curves. For day-ahead and intraday trading, the operating band uses the forecast available 90 minutes before delivery. Reserve marketing uses the band determined at 07:00 on the preceding day. The applicable reference technology, locations and terms are set for each connection point. *Source: mitnetz-strom.de*
@@ -51,15 +53,13 @@ That matters when valuing an FCA. Taking away an hour of charging can affect a d
 
 ## What the co-optimised results show
 
-![Modelled battery margin impact of MITNETZ FCA variants during the December 2026 Dunkelflaute](/images/blog/dunkelflaute-mitnetz-fca-cropped.png)
+| MITNETZ FCA pairing | 3–7 Dec 2026, co-optimised | 3–7 Dec 2026, day-ahead only | 12-month context, Oct 2025–Sep 2026 |
+|---|---|---|---|
+| Type 1 | −9.3% | −21.7% | −8.8% |
+| Type 2 | −14.6% | −34.5% | −11.6% |
+| Type 3 | −17.1% | −38.5% | −15.8% |
 
-| MITNETZ FCA pairing | 3–7 Dec 2026 | 12-month context, Oct 2025–Sep 2026 |
-|---|---|---|
-| Type 1 | −9.3% | −8.8% |
-| Type 2 | −14.6% | −11.6% |
-| Type 3 | −17.1% | −15.8% |
-
-*Modelled change in co-optimised trading margin versus an unrestricted connection. The December event falls outside the 12-month comparison period.*
+*Modelled change in trading margin versus an unrestricted connection. The day-ahead-only figures, shown in the chart above, come from a separate day-ahead dispatch run. The December event falls outside the 12-month comparison period.*
 
 The choice of terms moved the result by 7.8 percentage points during the December window and 7.0 points over the separate 12-month run. That spread is commercially relevant when comparing connection offers or setting an acquisition price.
 
