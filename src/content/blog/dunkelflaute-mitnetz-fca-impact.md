@@ -20,6 +20,8 @@ author: 'Revolt Energy'
 
 How much could the terms of a flexible connection agreement (FCA) cost a battery during a period of low wind and solar generation? We modelled a 100 MW / 400 MWh standalone battery under three pairings of MITNETZ's published import and export terms.
 
+![Modelled battery margin impact of MITNETZ FCA variants during the December 2026 Dunkelflaute](/images/blog/dunkelflaute-mitnetz-fca.png)
+
 ## The FCA impact depends on which markets you model
 
 | MITNETZ FCA pairing | Day-ahead only | Across all modelled markets |
