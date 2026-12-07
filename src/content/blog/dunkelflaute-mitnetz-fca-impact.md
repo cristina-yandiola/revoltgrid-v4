@@ -51,7 +51,7 @@ That matters when valuing an FCA. Taking away an hour of charging can affect a d
 
 ## What the co-optimised results show
 
-![Modelled battery margin impact of MITNETZ FCA variants during the December 2026 Dunkelflaute](/images/blog/dunkelflaute-mitnetz-fca.png)
+![Modelled battery margin impact of MITNETZ FCA variants during the December 2026 Dunkelflaute](/images/blog/dunkelflaute-mitnetz-fca-cropped.png)
 
 | MITNETZ FCA pairing | 3–7 Dec 2026 | 12-month context, Oct 2025–Sep 2026 |
 |---|---|---|

@@ -82,6 +82,19 @@ const articleSchema = {
 		}
 	}
 
+	/* Ordered lists keep their numbers (site default renders dots) */
+	.article-body ol {
+		list-style: decimal outside !important;
+		padding-left: 1.5rem;
+	}
+	.article-body ol > li {
+		list-style: decimal !important;
+	}
+	.article-body ol > li::marker {
+		color: #1a7f7a;
+		font-weight: 700;
+	}
+
 	/* Article tables: readable data tables with clear spacing */
 	.article-body table {
 		width: 100%;
