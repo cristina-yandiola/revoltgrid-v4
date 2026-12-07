@@ -24,12 +24,11 @@ Wind and solar covered roughly 5–8% of German electricity demand on 3–6 Dece
 
 MITNETZ's published framework links a standalone battery's import and export limits to forecast wind and solar generation at reference locations assigned to the project. The applicable forecast is converted into a reference generation level using MITNETZ's published curves. For day-ahead and intraday trading, the operating band uses the forecast available 90 minutes before delivery. Reserve marketing uses the band determined at 07:00 on the preceding day. The applicable reference technology, locations and terms are set for each connection point. *Source: mitnetz-strom.de*
 
-We paired the published import and export variants by number for this comparison. The table shows where each limit starts to reduce available power. Between the stated thresholds and endpoints, the limits taper linearly.
+We paired the published import and export variants by number for this comparison. The table shows where each limit starts to reduce available power. Between those thresholds and their endpoints the limits taper linearly — the daytime charging limit falls towards zero as reference generation approaches zero, and the discharging limit falls to zero at the endpoints shown.
 
 | Reference generation level | Type 1 | Type 2 | Type 3 |
 |---|---|---|---|
 | Charging starts to be restricted below | 10% | 20% | 30% |
-| Daytime charging limit falls to zero at | 0% | 0% | 0% |
 | Discharging starts to be restricted above | 50% | 40% | 30% |
 | Discharging limit falls to zero at | 100% | 80% | 60% |
 

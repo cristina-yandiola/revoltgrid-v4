@@ -82,6 +82,36 @@ const articleSchema = {
 		}
 	}
 
+	/* Article tables: readable data tables with clear spacing */
+	.article-body table {
+		width: 100%;
+		border-collapse: collapse;
+		margin: 1.75rem 0 2rem !important;
+		font-size: 0.9375rem;
+		line-height: 1.45;
+	}
+	.article-body thead th {
+		text-align: left;
+		font-weight: 700;
+		color: #1f2937;
+		padding: 0.55rem 1rem 0.55rem 0;
+		border-bottom: 2px solid #1a7f7a;
+	}
+	.article-body tbody td {
+		padding: 0.55rem 1rem 0.55rem 0;
+		border-bottom: 1px solid #e2e8f0;
+		color: #475569;
+		vertical-align: top;
+	}
+	.article-body tbody td:first-child {
+		color: #334155;
+	}
+	/* caption-style italic line following a table */
+	.article-body table + p > em {
+		font-size: 0.85rem;
+		color: #6b7280;
+	}
+
 	/* Article images: product mockup photos, presented simply */
 	.article-body p:has(> img) {
 		margin: 2.75rem 0 3rem !important;
